@@ -218,7 +218,7 @@ jobs:
           rustup toolchain install 1.91.1 --profile minimal
           rustup default 1.91.1
       - name: Scan authored source with measured coverage
-        uses: SonarSource/sonarqube-scan-action@d209202bc7d53ff1cc128f7f907dac145c9d6ae9
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
