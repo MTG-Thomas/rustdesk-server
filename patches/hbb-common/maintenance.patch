@@ -1301,7 +1301,7 @@ index d4b29bb..0bcf112 100644
                  path.to_string_lossy(),
                  "/tmp/fake_malicious_home",
 diff --git a/src/proxy.rs b/src/proxy.rs
-index d3b8a76..d23492a 100644
+index d3b8a76..3236cea 100644
 --- a/src/proxy.rs
 +++ b/src/proxy.rs
 @@ -4,7 +4,6 @@ use std::{
@@ -1339,6 +1339,15 @@ index d3b8a76..d23492a 100644
      fn into_url(self) -> Result<Url, ProxyError> {
          (&*self).into_url()
      }
+@@ -207,7 +206,7 @@ impl ProxyScheme {
+             addrs
+                 .into_iter()
+                 .next()
+-                .ok_or_else(|| ProxyError::UrlParseScheme(url::ParseError::EmptyHost))
++                .ok_or(ProxyError::UrlParseScheme(url::ParseError::EmptyHost))
+         };
+ 
+         let mut scheme: Self = match url.scheme() {
 @@ -229,7 +228,7 @@ impl ProxyScheme {
          match self {
              ProxyScheme::Http { host, .. } => self.resolve_host(host, 80).await,

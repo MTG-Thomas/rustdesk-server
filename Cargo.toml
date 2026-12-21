@@ -3,7 +3,7 @@ name = "hbbs"
 version = "1.1.17"
 authors = ["rustdesk <info@rustdesk.com>"]
 edition = "2021"
-rust-version = "1.91"
+rust-version = "1.94"
 build = "build.rs"
 default-run = "hbbs"
 
@@ -25,7 +25,7 @@ lazy_static = "1.4"
 clap = "4.6"
 ini = { package = "rust-ini", version = "0.21" }
 base64 = "0.13"
-sqlx = { version = "0.8.6", default-features = false, features = ["runtime-tokio", "sqlite"] }
+sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "sqlite"] }
 deadpool = { version = "0.8", default-features = false, features = ["managed", "rt_tokio_1"] }
 async-trait = "0.1"
 async-speed-limit = { git = "https://github.com/open-trade/async-speed-limit" }

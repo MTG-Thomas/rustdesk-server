@@ -1,6 +1,6 @@
 {
   "revision": "69cea8dafee147848ae88702029f4bf7df7224c3",
-  "patch_sha256": "beaeb61c33030e7904209fd05a961f1c2044f357b0d3cd48143006b297c52ada",
+  "patch_sha256": "629b4056d653727d57ff6f1af79659712501cf12e20ee92f520fe5ed7cf3c690",
   "files": {
     "Cargo.toml": {
       "before": "54f297e75dfa0748c7d06d1e251811e369b6f9aa7d566716c150efad2720556f",
@@ -40,7 +40,7 @@
     },
     "src/proxy.rs": {
       "before": "2fe3017ea39c5666e255a59e16946c52d1adaac065a566a579f3560db8d65406",
-      "after": "e781e76ef83a58473ede2d12e9544018aca10b05023ec31a015002e5f73f6f9b"
+      "after": "d3f84a9bb12ac0af4e928fe1b3f21cce669e866c98bf5dc399f70af3a5d76561"
     },
     "src/stream.rs": {
       "before": "bb541d243e0c7b8c22c82ff0acfd6e2fa0ed792acb57427a1d10852e46392d11",
